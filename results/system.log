@@ -1,0 +1,18 @@
+2026-12-02 23:29:44 [INFO] __main__: Генерация тестового набора изображений в dataset ...
+2026-12-02 23:29:45 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_01_embryo_norm.png
+2026-12-02 23:29:45 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_02_embryo_early.png
+2026-12-02 23:29:45 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_03_infertile_clear.png
+2026-12-02 23:29:46 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_04_infertile_yolk.png
+2026-12-02 23:29:46 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_05_defect_crack.png
+2026-12-02 23:29:47 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_06_low_light_noise.png
+2026-12-02 23:29:47 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_07_embryo_shifted.png
+2026-12-02 23:29:47 [INFO] src.dataset_generator: Сгенерирован тестовый кадр: egg_08_error_empty_dark.png
+2026-12-02 23:29:48 [INFO] __main__: Кадр egg_01_embryo_norm.png -> EMBRYO_DETECTED (FERTILE_NORMAL), увер.=0.96, CV=51.30 мс, ПЛК=0 (CMD_PASS)
+2026-12-02 23:29:48 [INFO] __main__: Кадр egg_02_embryo_early.png -> EMBRYO_DETECTED (FERTILE_EARLY), увер.=0.94, CV=50.93 мс, ПЛК=0 (CMD_PASS)
+2026-12-02 23:29:48 [INFO] __main__: Кадр egg_03_infertile_clear.png -> NO_EMBRYO (INFERTILE_CLEAR), увер.=0.97, CV=51.26 мс, ПЛК=1 (CMD_REJECT)
+2026-12-02 23:29:48 [INFO] __main__: Кадр egg_04_infertile_yolk.png -> NO_EMBRYO (INFERTILE_YOLK_SHIFT), увер.=0.97, CV=48.72 мс, ПЛК=1 (CMD_REJECT)
+2026-12-02 23:29:48 [INFO] __main__: Кадр egg_05_defect_crack.png -> NO_EMBRYO (SHELL_DEFECT), увер.=0.99, CV=45.98 мс, ПЛК=1 (CMD_REJECT)
+2026-12-02 23:29:49 [INFO] __main__: Кадр egg_06_low_light_noise.png -> EMBRYO_DETECTED (FERTILE_NORMAL), увер.=0.96, CV=41.85 мс, ПЛК=0 (CMD_PASS)
+2026-12-02 23:29:49 [INFO] __main__: Кадр egg_07_embryo_shifted.png -> EMBRYO_DETECTED (FERTILE_NORMAL), увер.=0.96, CV=37.03 мс, ПЛК=0 (CMD_PASS)
+2026-12-02 23:29:49 [INFO] __main__: Кадр egg_08_error_empty_dark.png -> ERROR_FRAME (NO_OBJECT_OR_BACKLIGHT_OFF), увер.=0.98, CV=2.94 мс, ПЛК=2 (CMD_ERROR_RETRY)
+2026-12-02 23:29:49 [INFO] src.logger: Сохранены отчёты: results\inspection_log.json и results\metrics_summary.csv

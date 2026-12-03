@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "egg_01_embryo_norm.png",
+    "expected_status": "EMBRYO_DETECTED",
+    "expected_sub_status": "FERTILE_NORMAL",
+    "description": "Нормальное оплодотворённое яйцо (6–7 сутки): плотный эмбрион, развитая сосудистая сеть, воздушная камера сверху."
+  },
+  {
+    "filename": "egg_02_embryo_early.png",
+    "expected_status": "EMBRYO_DETECTED",
+    "expected_sub_status": "FERTILE_EARLY",
+    "description": "Ранняя стадия развития (4–5 сутки): компактная умеренная тень зародыша и тонкая радиальная сосудистая сетка."
+  },
+  {
+    "filename": "egg_03_infertile_clear.png",
+    "expected_status": "NO_EMBRYO",
+    "expected_sub_status": "INFERTILE_CLEAR",
+    "description": "Неоплодотворённое «светлое» яйцо: равномерное жёлто-оранжевое свечение, воздушная камера сверху, ядро и сосуды отсутствуют."
+  },
+  {
+    "filename": "egg_04_infertile_yolk.png",
+    "expected_status": "NO_EMBRYO",
+    "expected_sub_status": "INFERTILE_YOLK_SHIFT",
+    "description": "Неоплодотворённое яйцо со смещённым желтком (пограничный случай): размытое тёплое пятно без резкой границы и без сосудов."
+  },
+  {
+    "filename": "egg_05_defect_crack.png",
+    "expected_status": "NO_EMBRYO",
+    "expected_sub_status": "SHELL_DEFECT",
+    "description": "Дефект скорлупы: яркая зигзагообразная трещина на просвет и непрозрачное пятно загрязнения на краю скорлупы."
+  },
+  {
+    "filename": "egg_06_low_light_noise.png",
+    "expected_status": "EMBRYO_DETECTED",
+    "expected_sub_status": "FERTILE_NORMAL",
+    "description": "Пограничный случай: оплодотворённое яйцо при заниженной яркости подсветки (42%), гауссовом и импульсном шуме матрицы."
+  },
+  {
+    "filename": "egg_07_embryo_shifted.png",
+    "expected_status": "EMBRYO_DETECTED",
+    "expected_sub_status": "FERTILE_NORMAL",
+    "description": "Оплодотворённое яйцо со смещением позиции, наклоном на +22 градуса и уменьшенным масштабом (0.86x)."
+  },
+  {
+    "filename": "egg_08_error_empty_dark.png",
+    "expected_status": "ERROR_FRAME",
+    "expected_sub_status": "NO_OBJECT_OR_BACKLIGHT_OFF",
+    "description": "Аварийный кадр: отсутствие объекта в зоне контроля или отказ светодиодной подсветки овоскопа."
+  }
+]
